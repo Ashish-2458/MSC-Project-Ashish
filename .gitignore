@@ -1,0 +1,21 @@
+# Dependencies & build outputs
+**/node_modules/
+**/.next/
+**/out/
+**/build/
+**/coverage/
+
+# Environment variables & secrets (keep example templates)
+**/.env*
+!**/.env.example
+
+# Python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# OS & logs
+.DS_Store
+Thumbs.db
+**/*.log
+*.tsbuildinfo
